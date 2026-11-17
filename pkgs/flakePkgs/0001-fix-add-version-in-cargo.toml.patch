@@ -1,0 +1,25 @@
+From 9d99c6f984cd9d5ba5e148e075293c4f4a87e725 Mon Sep 17 00:00:00 2001
+From: phanirithvij <phanirithvij2000@gmail.com>
+Date: Wed, 18 Nov 2026 01:04:50 +0530
+Subject: [PATCH] fix: add version in cargo.toml
+
+Signed-off-by: phanirithvij <phanirithvij2000@gmail.com>
+---
+ Cargo.toml | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/Cargo.toml b/Cargo.toml
+index 4711887..247ab65 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -9,6 +9,7 @@ description = "Track where Nixpkgs pull requests have reached."
+ readme = "README.md"
+ repository = "https://github.com/uncenter/nixpkgs-track"
+ license = "MIT"
++version = "0.6.0"
+ 
+ [workspace.lints.clippy]
+ all = { level = "warn", priority = -1 }
+-- 
+2.56.0
+
