@@ -2,6 +2,6 @@
   stdenv,
 }:
 let
-  f = builtins.getFlake "github:ghostty-org/ghostty/6d9577708a211b0e6c5e6c6886f3cfb7efc47555";
+  f = builtins.getFlake "github:ghostty-org/ghostty/90c60853de95b1131cb560f443e429b22950bf1f";
 in
 f.packages.${stdenv.hostPlatform.system}.default

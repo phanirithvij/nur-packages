@@ -1,7 +1,7 @@
 # https://github.com/NotAShelf/nvf/blob/main/configuration.nix
 { pkgs, ... }:
 let
-  nvf = builtins.getFlake "github:NotAShelf/nvf/d38e36c2513337b56a3b16af268c7a3f2d33de7a";
+  nvf = builtins.getFlake "github:NotAShelf/nvf/d12579292f2e25b0ba79a6eba3affb2908f27452";
 in
 (nvf.lib.neovimConfiguration {
   inherit pkgs;

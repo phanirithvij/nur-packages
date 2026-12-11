@@ -4,13 +4,13 @@
 }:
 subtitlecomposer.overrideAttrs (
   _: _: {
-    version = "0.8.2-unstable-2026-11-14";
+    version = "0.8.2-unstable-2026-12-09";
     src = fetchFromGitLab {
       domain = "invent.kde.org";
       owner = "multimedia";
       repo = "subtitlecomposer";
-      rev = "aff2bb731d4cc18c676c2e424ef359ac3e850fc2";
-      hash = "sha256-U2llLup7EliE+DMhYJ+/2kzrQgiKTOmctF0GX3O1lD0=";
+      rev = "c1099783ba842e3b24904f9880d1fd1ee30c33db";
+      hash = "sha256-5jWuCLjePM4TijGlaeLzcPTnz81UcWlu5abKHB6Sq4s=";
     };
   }
 )

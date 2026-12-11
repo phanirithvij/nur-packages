@@ -7,14 +7,14 @@
 git-bug.overrideAttrs (
   finalAttrs: prevAttrs: {
     pname = "git-bug";
-    version = "0.12.0-unstable-2026-11-14";
+    version = "0.12.0-unstable-2026-12-11";
     src = fetchFromGitHub {
       owner = "git-bug";
       repo = "git-bug";
-      rev = "0abc9497f954a1ed4d5a5ebc8b88f262fc4983cf";
-      hash = "sha256-HyzpvFW24K9gA5Ayd7/i/b8CPwauauOMhc1L9VxdPSg=";
+      rev = "a6785ebba7f84b912c7ef1a64f687bd4e9457c1b";
+      hash = "sha256-Z48MqM5aAhBEP6aW7T5ZdfYKySpc2oFOTppg05AHHPU=";
     };
-    vendorHash = "sha256-5wvgJOph8vTohvfxskpoPK98LuQi9CzN7jDgDATC6Mg=";
+    vendorHash = "sha256-UdegCeOVSfkozHuss2XQFS8zniExKE2kG7tbm/FXpac=";
     ldflags = (prevAttrs.ldflags or [ ]) ++ [ "-s" ];
 
     webui = git-bug.webui.overrideAttrs (
@@ -29,7 +29,7 @@ git-bug.overrideAttrs (
             ;
           pnpm = pnpm_10;
           fetcherVersion = 5;
-          hash = "sha256-bGi3N7niqG2OvfN/KhAg5H9XxiLhXbYmC/CBWK3pkP4=";
+          hash = "sha256-jzBHUOXZFRRDfUWCq8vzNl9Av5xUWLpbX0Xtj/bcGCQ=";
         };
       }
     );
