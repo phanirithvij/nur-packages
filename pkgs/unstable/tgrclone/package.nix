@@ -5,7 +5,7 @@
 rclone.overrideAttrs (
   f: _: {
     pname = "rclone";
-    version = "1.76.0-unstable-2026-11-19";
+    version = "1.76.1-unstable-2026-12-12";
     src =
       (fetchFromGitHub {
         owner = "tgdrive";
@@ -14,7 +14,7 @@ rclone.overrideAttrs (
         hash = "sha256-lUnq7zFsLlfJamoJ/by2rjkmEaiKanw2TezKhPnrV7E=";
       })
       // {
-        tag = "489566f491b45cc631b5c53cd236642a24246498";
+        tag = "3c3b0773f792e27001b61f1c2773186c03d87cb0";
       };
     vendorHash = "sha256-PxKjyuEIi0umBr23kif1cB4Ok3G3akRLGECCosk34sE=";
     doInstallCheck = false;
